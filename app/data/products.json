@@ -1,0 +1,356 @@
+[
+    {
+        "id": "nike_dunk_pink",
+        "name": "Nike Dunk Low Pink Velvet",
+        "category": "footwear",
+        "colors": [
+            "pink",
+            "white"
+        ],
+        "style": "streetwear",
+        "season": [
+            "summer",
+            "spring",
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 12000,
+        "gender": "female"
+    },
+    {
+        "id": "white_crop_top",
+        "name": "Essential White Crop Top",
+        "category": "top",
+        "colors": [
+            "white"
+        ],
+        "style": "casual",
+        "season": [
+            "summer",
+            "spring",
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing",
+            "gym"
+        ],
+        "price": 1500,
+        "gender": "female"
+    },
+    {
+        "id": "black_cargo_pants",
+        "name": "Urban Black Cargo Pants",
+        "category": "bottom",
+        "colors": [
+            "black"
+        ],
+        "style": "streetwear",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 3500,
+        "gender": "female"
+    },
+    {
+        "id": "silver_hoops",
+        "name": "Classic Silver Hoops",
+        "category": "accessory",
+        "colors": [
+            "silver"
+        ],
+        "style": "casual",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing",
+            "formal"
+        ],
+        "price": 800,
+        "gender": "female"
+    },
+    {
+        "id": "oversized_hoodie_grey",
+        "name": "Oversized Grey Hoodie",
+        "category": "top",
+        "colors": [
+            "grey"
+        ],
+        "style": "streetwear",
+        "season": [
+            "winter",
+            "fall"
+        ],
+        "occasion": [
+            "casual",
+            "gym"
+        ],
+        "price": 2500,
+        "gender": "unisex"
+    },
+    {
+        "id": "straight_leg_jeans_blue",
+        "name": "Blue Straight Leg Jeans",
+        "category": "bottom",
+        "colors": [
+            "blue"
+        ],
+        "style": "casual",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 4000,
+        "gender": "female"
+    },
+    {
+        "id": "tote_bag_canvas",
+        "name": "Canvas Tote Bag",
+        "category": "accessory",
+        "colors": [
+            "beige",
+            "white"
+        ],
+        "style": "casual",
+        "season": [
+            "summer",
+            "spring"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 1200,
+        "gender": "unisex"
+    },
+    {
+        "id": "adidas_ultraboost_black",
+        "name": "Adidas Ultraboost 5.0",
+        "category": "footwear",
+        "colors": [
+            "black"
+        ],
+        "style": "athleisure",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "gym",
+            "casual"
+        ],
+        "price": 15000,
+        "gender": "male"
+    },
+    {
+        "id": "graphic_tee_vintage",
+        "name": "Vintage Rock Tee",
+        "category": "top",
+        "colors": [
+            "black",
+            "grey"
+        ],
+        "style": "streetwear",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 1800,
+        "gender": "unisex"
+    },
+    {
+        "id": "baggy_jeans_light_blue",
+        "name": "Light Blue Baggy Jeans",
+        "category": "bottom",
+        "colors": [
+            "blue"
+        ],
+        "style": "streetwear",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 3800,
+        "gender": "female"
+    },
+    {
+        "id": "beanie_neon_green",
+        "name": "Neon Green Beanie",
+        "category": "accessory",
+        "colors": [
+            "green"
+        ],
+        "style": "streetwear",
+        "season": [
+            "winter"
+        ],
+        "occasion": [
+            "casual"
+        ],
+        "price": 900,
+        "gender": "unisex"
+    },
+    {
+        "id": "denim_jacket_classic",
+        "name": "Classic Denim Jacket",
+        "category": "top",
+        "colors": [
+            "blue"
+        ],
+        "style": "casual",
+        "season": [
+            "spring",
+            "fall"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 4500,
+        "gender": "unisex"
+    },
+    {
+        "id": "linen_trousers_beige",
+        "name": "Beige Linen Trousers",
+        "category": "bottom",
+        "colors": [
+            "beige"
+        ],
+        "style": "casual",
+        "season": [
+            "summer"
+        ],
+        "occasion": [
+            "casual",
+            "outing"
+        ],
+        "price": 2800,
+        "gender": "male"
+    },
+    {
+        "id": "white_sneakers_minimal",
+        "name": "Minimal White Sneakers",
+        "category": "footwear",
+        "colors": [
+            "white"
+        ],
+        "style": "casual",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "casual",
+            "outing",
+            "formal"
+        ],
+        "price": 5000,
+        "gender": "unisex"
+    },
+    {
+        "id": "leather_watch_brown",
+        "name": "Brown Leather Watch",
+        "category": "accessory",
+        "colors": [
+            "brown",
+            "gold"
+        ],
+        "style": "formal",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "formal",
+            "outing"
+        ],
+        "price": 7500,
+        "gender": "unisex"
+    },
+    {
+        "id": "mesh_running_shorts",
+        "name": "Mesh Running Shorts",
+        "category": "bottom",
+        "colors": [
+            "black"
+        ],
+        "style": "athleisure",
+        "season": [
+            "summer",
+            "spring"
+        ],
+        "occasion": [
+            "gym",
+            "casual"
+        ],
+        "price": 1200,
+        "gender": "unisex"
+    },
+    {
+        "id": "compression_shirt_white",
+        "name": "White Compression Shirt",
+        "category": "top",
+        "colors": [
+            "white"
+        ],
+        "style": "athleisure",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "gym"
+        ],
+        "price": 1800,
+        "gender": "male"
+    },
+    {
+        "id": "leggings_high_waist",
+        "name": "High-Waist Performance Leggings",
+        "category": "bottom",
+        "colors": [
+            "dark-blue"
+        ],
+        "style": "athleisure",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "gym",
+            "casual"
+        ],
+        "price": 2200,
+        "gender": "female"
+    },
+    {
+        "id": "sports_bra_padded",
+        "name": "Medium-Support Sports Bra",
+        "category": "top",
+        "colors": [
+            "pink"
+        ],
+        "style": "athleisure",
+        "season": [
+            "all"
+        ],
+        "occasion": [
+            "gym"
+        ],
+        "price": 1200,
+        "gender": "female"
+    }
+]
